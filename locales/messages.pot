@@ -1,0 +1,257 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-05 11:25+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: app.py:19
+msgid "Password"
+msgstr ""
+
+#: app.py:23
+msgid "Wrong password"
+msgstr ""
+
+#: app.py:33
+msgid "Home"
+msgstr ""
+
+#: app.py:34 pages/home.py:31 pages/rider_analysis.py:26
+msgid "Rider Analysis"
+msgstr ""
+
+#: app.py:35 pages/home.py:35 pages/yearly_analysis.py:20
+msgid "Yearly Analysis"
+msgstr ""
+
+#: pages/home.py:11
+msgid "A visual explorer of results from the Gardenissima."
+msgstr ""
+
+#: pages/home.py:14
+msgid ""
+"This is a non-commercial application to visualize results of the "
+"[**Gardenissima**](https://www.gardenissima.it/en/) ski race in Val Gardena, "
+"Südtirol/Alto Adige."
+msgstr ""
+
+#: pages/home.py:20
+msgid ""
+"Created by [**Simon Landauer**](https://github.com/simonsaysenjoy) 2026.\n"
+"\n"
+"Open source - logo and data used with "
+"kind permission of **Associazione Turistica Selva Val Gardena / "
+"Tourismusverein Wolkenstein**."
+msgstr ""
+
+#: pages/home.py:32
+msgid "Search and compare individual riders across all years."
+msgstr ""
+
+#: pages/home.py:36
+msgid "Explore year-by-year trends and distributions."
+msgstr ""
+
+#: pages/rider_analysis.py:28
+msgid "ℹ️ Category labels"
+msgstr ""
+
+#: pages/rider_analysis.py:31
+msgid ""
+"Categories ending in **(P)** are the scored/ranked group (FIS/FISI points). "
+"**(NP)** is the unscored recreational group. **(P+NP)** means the two groups "
+"were combined into a single start list that year. Categories without a "
+"suffix (e.g. Atlete FIS, Giornalisti) have no scoring split."
+msgstr ""
+
+#: pages/rider_analysis.py:38
+msgid "ℹ️ Shorter track 2017"
+msgstr ""
+
+#: pages/rider_analysis.py:41
+msgid ""
+"Due to conditions the race was shortened in the the year 2017, consequently "
+"leading to shorter race times.Consider this when comparing."
+msgstr ""
+
+#: pages/rider_analysis.py:49
+msgid "Normalize data"
+msgstr ""
+
+#: pages/rider_analysis.py:51
+msgid "Time: gap to leader · Rank: overall rank · Starting number: % of field"
+msgstr ""
+
+#: pages/rider_analysis.py:54
+msgid "Rider History"
+msgstr ""
+
+#: pages/rider_analysis.py:54
+msgid "Head-to-Head"
+msgstr ""
+
+#: pages/rider_analysis.py:64
+msgid "Name"
+msgstr ""
+
+#: pages/rider_analysis.py:65 src/charts.py:270
+msgid "Year"
+msgstr ""
+
+#: pages/rider_analysis.py:66
+msgid "Starting Number"
+msgstr ""
+
+#: pages/rider_analysis.py:67
+msgid "Class"
+msgstr ""
+
+#: pages/rider_analysis.py:68
+msgid "Rank (group)"
+msgstr ""
+
+#: pages/rider_analysis.py:69
+msgid "Rank (overall)"
+msgstr ""
+
+#: pages/rider_analysis.py:70 src/charts.py:44 src/charts.py:72
+#: src/charts.py:81 src/charts.py:132 src/charts.py:141 src/charts.py:194
+#: src/charts.py:203
+msgid "Time"
+msgstr ""
+
+#: pages/rider_analysis.py:71
+msgid "Time (behind best)"
+msgstr ""
+
+#: pages/rider_analysis.py:76
+msgid "Select rider"
+msgstr ""
+
+#: pages/rider_analysis.py:76
+msgid "Type to search…"
+msgstr ""
+
+#: pages/rider_analysis.py:86
+msgid "Years"
+msgstr ""
+
+#: pages/rider_analysis.py:87
+msgid "Best rank"
+msgstr ""
+
+#: pages/rider_analysis.py:88
+msgid "Best time"
+msgstr ""
+
+#: pages/rider_analysis.py:92
+msgid "Time across years"
+msgstr ""
+
+#: pages/rider_analysis.py:94
+msgid "Rank across years"
+msgstr ""
+
+#: pages/rider_analysis.py:96
+msgid "Starting number across years"
+msgstr ""
+
+#: pages/rider_analysis.py:110
+msgid "Select riders (up to 5)"
+msgstr ""
+
+#: pages/rider_analysis.py:116
+msgid "Filter by category (optional)"
+msgstr ""
+
+#: pages/rider_analysis.py:116 pages/rider_analysis.py:117
+msgid "All"
+msgstr ""
+
+#: pages/rider_analysis.py:122
+msgid "Time comparison"
+msgstr ""
+
+#: pages/rider_analysis.py:124
+msgid "Rank comparison"
+msgstr ""
+
+#: pages/rider_analysis.py:126
+msgid "Starting number comparison"
+msgstr ""
+
+#: src/charts.py:56
+msgid "Time behind leader"
+msgstr ""
+
+#: src/charts.py:71
+msgid "Behind leader"
+msgstr ""
+
+#: src/charts.py:73 src/charts.py:82 src/charts.py:133 src/charts.py:142
+#: src/charts.py:192 src/charts.py:201
+msgid "Category"
+msgstr ""
+
+#: src/charts.py:74 src/charts.py:83 src/charts.py:140 src/charts.py:193
+#: src/charts.py:202
+msgid "Rank"
+msgstr ""
+
+#: src/charts.py:75 src/charts.py:84 src/charts.py:134 src/charts.py:143
+#: src/charts.py:191 src/charts.py:200
+msgid "Starting number"
+msgstr ""
+
+#: src/charts.py:130
+msgid "Overall rank"
+msgstr ""
+
+#: src/charts.py:131
+msgid "Category rank"
+msgstr ""
+
+#: src/charts.py:172
+msgid "Overall rank across all categories (1 = best)"
+msgstr ""
+
+#: src/charts.py:174
+msgid "Rank (1 = best)"
+msgstr ""
+
+#: src/charts.py:190
+msgid "Starting %"
+msgstr ""
+
+#: src/charts.py:232
+msgid "Starting position % of field (lower = better)"
+msgstr ""
+
+#: src/charts.py:234
+msgid "Starting number (lower = better seeding)"
+msgstr ""
+
+#: src/charts.py:250
+msgid "Other"
+msgstr ""
+
+#: src/charts.py:270 src/charts.py:282
+msgid "Share (%)"
+msgstr ""
+
+#: src/charts.py:275
+msgid "Country distribution by year"
+msgstr ""

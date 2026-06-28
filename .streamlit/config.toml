@@ -1,0 +1,14 @@
+
+[theme]
+base="light"
+backgroundColor="white"
+primaryColor="#E30613"                      # redish
+secondaryBackgroundColor="#58B2CF"          # blueish
+dataframeHeaderBackgroundColor="#B6B2AE"    # brownish
+borderColor="#B6B2AE"
+baseRadius="full"
+
+[theme.sidebar]
+textColor="white"
+secondaryBackgroundColor="#B6B2AE"
+

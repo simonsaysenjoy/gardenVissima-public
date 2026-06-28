@@ -1,0 +1,216 @@
+# Italian translations for GardenVissima
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+
+# auth
+msgid "Password"
+msgstr "Password"
+
+msgid "Wrong password"
+msgstr "Password errata"
+
+# header
+msgid "A visual explorer of results from the Gardenissima."
+msgstr "Un esploratore visuale dei risultati della Gardenissima."
+
+msgid ""
+"This is a non-commercial application to visualize results of the "
+"[**Gardenissima**](https://www.gardenissima.it/en/) ski race in Val Gardena, "
+"Südtirol/Alto Adige."
+msgstr ""
+"Questa è un'applicazione non commerciale per visualizzare i risultati della "
+"gara di sci [**Gardenissima**](https://www.gardenissima.it/en/) in Val Gardena, "
+"Südtirol/Alto Adige."
+
+msgid ""
+"Created by [**Simon Landauer**](https://github.com/simonsaysenjoy) 2026.\n"
+"\n"
+"Open source - logo and data used with "
+"kind permission of **Associazione Turistica Selva Val Gardena / "
+"Tourismusverein Wolkenstein**."
+msgstr ""
+"Creato da [**Simon Landauer**](https://github.com/simonsaysenjoy) 2026.\n"
+"\n"
+"Open source – logo e dati utilizzati con il gentile permesso dell'"
+"**Associazione Turistica Selva Val Gardena / Tourismusverein Wolkenstein**."
+
+# expanders
+msgid "ℹ️ Category labels"
+msgstr "ℹ️ Etichette categorie"
+
+msgid ""
+"Categories ending in **(P)** are the scored/ranked group (FIS/FISI points). "
+"**(NP)** is the unscored recreational group. "
+"**(P+NP)** means the two groups were combined into a single start list that year. "
+"Categories without a suffix (e.g. Atlete FIS, Giornalisti) have no scoring split."
+msgstr ""
+"Le categorie che terminano con **(P)** sono il gruppo classificato/premiato "
+"(punti FIS/FISI). "
+"**(NP)** è il gruppo ricreativo non classificato. "
+"**(P+NP)** significa che i due gruppi sono stati uniti in un'unica lista di "
+"partenza quell'anno. "
+"Le categorie senza suffisso (es. Atlete FIS, Giornalisti) non hanno suddivisione "
+"di punteggio."
+
+msgid "ℹ️ Shorter track 2017"
+msgstr "ℹ️ Percorso più corto 2017"
+
+msgid ""
+"Due to conditions the race was shortened in the the year 2017, consequently "
+"leading to shorter race times.Consider this when comparing."
+msgstr ""
+"A causa delle condizioni, la gara nel 2017 è stata accorciata, con conseguenti "
+"tempi di gara più brevi. Tenere presente questo quando si effettuano confronti."
+
+# controls
+msgid "Normalize data"
+msgstr "Normalizza dati"
+
+msgid "Time: gap to leader · Rank: overall rank · Starting number: % of field"
+msgstr "Tempo: distacco dal leader · Posizione: classifica generale · Numero di partenza: % del gruppo"
+
+# tabs
+msgid "Rider History"
+msgstr "Storia del corridore"
+
+msgid "Head-to-Head"
+msgstr "Confronto diretto"
+
+# tab 1
+msgid "Select rider"
+msgstr "Seleziona corridore"
+
+msgid "Type to search…"
+msgstr "Scrivi per cercare…"
+
+msgid "Years"
+msgstr "Anni"
+
+msgid "Best rank"
+msgstr "Miglior posizione"
+
+msgid "Best time"
+msgstr "Miglior tempo"
+
+msgid "Time across years"
+msgstr "Tempi nel corso degli anni"
+
+msgid "Rank across years"
+msgstr "Posizioni nel corso degli anni"
+
+msgid "Starting number across years"
+msgstr "Numero di partenza nel corso degli anni"
+
+# tab 2
+msgid "Select riders (up to 5)"
+msgstr "Seleziona corridori (fino a 5)"
+
+msgid "Filter by category (optional)"
+msgstr "Filtra per categoria (opzionale)"
+
+msgid "All"
+msgstr "Tutti"
+
+msgid "Time comparison"
+msgstr "Confronto tempi"
+
+msgid "Rank comparison"
+msgstr "Confronto posizioni"
+
+msgid "Starting number comparison"
+msgstr "Confronto numeri di partenza"
+
+# table columns
+msgid "Name"
+msgstr "Nome"
+
+msgid "Year"
+msgstr "Anno"
+
+msgid "Starting Number"
+msgstr "Numero di partenza"
+
+msgid "Class"
+msgstr "Categoria"
+
+msgid "Rank (group)"
+msgstr "Pos. (gruppo)"
+
+msgid "Rank (overall)"
+msgstr "Pos. (generale)"
+
+msgid "Time"
+msgstr "Tempo"
+
+msgid "Time (behind best)"
+msgstr "Tempo (distacco)"
+
+# chart hover labels
+msgid "Behind leader"
+msgstr "Distacco dal leader"
+
+msgid "Category"
+msgstr "Categoria"
+
+msgid "Rank"
+msgstr "Posizione"
+
+msgid "Starting number"
+msgstr "Numero di partenza"
+
+msgid "Overall rank"
+msgstr "Classifica generale"
+
+msgid "Category rank"
+msgstr "Classifica di categoria"
+
+msgid "Starting %"
+msgstr "Posizione partenza %"
+
+# home page
+msgid "Search and compare individual riders across all years."
+msgstr "Cerca e confronta i singoli corridori nel corso degli anni."
+
+msgid "Explore year-by-year trends and distributions."
+msgstr "Esplora tendenze e distribuzioni anno per anno."
+
+# yearly analysis
+msgid "Home"
+msgstr "Inizio"
+
+msgid "Rider Analysis"
+msgstr "Analisi corridori"
+
+msgid "Yearly Analysis"
+msgstr "Analisi annuale"
+
+msgid "Country distribution by year"
+msgstr "Distribuzione per paese e anno"
+
+msgid "Share (%)"
+msgstr "Quota (%)"
+
+msgid "Other"
+msgstr "Altro"
+
+msgid "Country"
+msgstr "Paese"
+
+# chart y-axis titles
+msgid "Time behind leader"
+msgstr "Distacco dal leader"
+
+msgid "Rank (1 = best)"
+msgstr "Posizione (1 = migliore)"
+
+msgid "Overall rank across all categories (1 = best)"
+msgstr "Classifica generale su tutte le categorie (1 = migliore)"
+
+msgid "Starting position % of field (lower = better)"
+msgstr "Posizione di partenza % del gruppo (più bassa = meglio)"
+
+msgid "Starting number (lower = better seeding)"
+msgstr "Numero di partenza (più basso = miglior piazzamento)"

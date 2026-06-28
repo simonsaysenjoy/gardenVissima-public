@@ -1,0 +1,214 @@
+# German translations for GardenVissima
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+
+# auth
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Wrong password"
+msgstr "Falsches Passwort"
+
+# header
+msgid "A visual explorer of results from the Gardenissima."
+msgstr "Eine visuelle Übersicht der Ergebnisse der Gardenissima."
+
+msgid ""
+"This is a non-commercial application to visualize results of the "
+"[**Gardenissima**](https://www.gardenissima.it/en/) ski race in Val Gardena, "
+"Südtirol/Alto Adige."
+msgstr ""
+"Dies ist eine nicht-kommerzielle Anwendung zur Visualisierung der Ergebnisse "
+"des [**Gardenissima**](https://www.gardenissima.it/en/) Skirennens in Val "
+"Gardena, Südtirol/Alto Adige."
+
+msgid ""
+"Created by [**Simon Landauer**](https://github.com/simonsaysenjoy) 2026.\n"
+"\n"
+"Open source - logo and data used with "
+"kind permission of **Associazione Turistica Selva Val Gardena / "
+"Tourismusverein Wolkenstein**."
+msgstr ""
+"Erstellt von [**Simon Landauer**](https://github.com/simonsaysenjoy) 2026.\n"
+"\n"
+"Open Source – Logo und Daten mit freundlicher Genehmigung der "
+"**Associazione Turistica Selva Val Gardena / Tourismusverein Wolkenstein**."
+
+# expanders
+msgid "ℹ️ Category labels"
+msgstr "ℹ️ Kategorienbezeichnungen"
+
+msgid ""
+"Categories ending in **(P)** are the scored/ranked group (FIS/FISI points). "
+"**(NP)** is the unscored recreational group. "
+"**(P+NP)** means the two groups were combined into a single start list that year. "
+"Categories without a suffix (e.g. Atlete FIS, Giornalisti) have no scoring split."
+msgstr ""
+"Kategorien mit der Endung **(P)** sind die gewertete Gruppe (FIS/FISI-Punkte). "
+"**(NP)** ist die nicht gewertete Freizeitgruppe. "
+"**(P+NP)** bedeutet, dass die beiden Gruppen in jenem Jahr in einer gemeinsamen "
+"Startliste zusammengefasst wurden. "
+"Kategorien ohne Suffix (z. B. Atlete FIS, Giornalisti) haben keine Wertungseinteilung."
+
+msgid "ℹ️ Shorter track 2017"
+msgstr "ℹ️ Kürzere Strecke 2017"
+
+msgid ""
+"Due to conditions the race was shortened in the the year 2017, consequently "
+"leading to shorter race times.Consider this when comparing."
+msgstr ""
+"Aufgrund der Bedingungen wurde das Rennen 2017 verkürzt, was zu kürzeren "
+"Rennzeiten führte. Bitte beim Vergleich beachten."
+
+# controls
+msgid "Normalize data"
+msgstr "Daten normalisieren"
+
+msgid "Time: gap to leader · Rank: overall rank · Starting number: % of field"
+msgstr "Zeit: Abstand zum Führenden · Rang: Gesamtrang · Startnummer: % des Feldes"
+
+# tabs
+msgid "Rider History"
+msgstr "Fahrerhistorie"
+
+msgid "Head-to-Head"
+msgstr "Direktvergleich"
+
+# tab 1
+msgid "Select rider"
+msgstr "Fahrer auswählen"
+
+msgid "Type to search…"
+msgstr "Tippen zum Suchen…"
+
+msgid "Years"
+msgstr "Jahre"
+
+msgid "Best rank"
+msgstr "Beste Platzierung"
+
+msgid "Best time"
+msgstr "Beste Zeit"
+
+msgid "Time across years"
+msgstr "Zeit über die Jahre"
+
+msgid "Rank across years"
+msgstr "Platzierung über die Jahre"
+
+msgid "Starting number across years"
+msgstr "Startnummer über die Jahre"
+
+# tab 2
+msgid "Select riders (up to 5)"
+msgstr "Fahrer auswählen (bis zu 5)"
+
+msgid "Filter by category (optional)"
+msgstr "Nach Kategorie filtern (optional)"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Time comparison"
+msgstr "Zeitvergleich"
+
+msgid "Rank comparison"
+msgstr "Platzierungsvergleich"
+
+msgid "Starting number comparison"
+msgstr "Startnummernvergleich"
+
+# table columns
+msgid "Name"
+msgstr "Name"
+
+msgid "Year"
+msgstr "Jahr"
+
+msgid "Starting Number"
+msgstr "Startnummer"
+
+msgid "Class"
+msgstr "Klasse"
+
+msgid "Rank (group)"
+msgstr "Rang (Gruppe)"
+
+msgid "Rank (overall)"
+msgstr "Rang (gesamt)"
+
+msgid "Time"
+msgstr "Zeit"
+
+msgid "Time (behind best)"
+msgstr "Zeit (hinter Bester)"
+
+# chart hover labels
+msgid "Behind leader"
+msgstr "Abstand Führender"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Rank"
+msgstr "Rang"
+
+msgid "Starting number"
+msgstr "Startnummer"
+
+msgid "Overall rank"
+msgstr "Gesamtrang"
+
+msgid "Category rank"
+msgstr "Kategorierang"
+
+msgid "Starting %"
+msgstr "Startposition %"
+
+# home page
+msgid "Search and compare individual riders across all years."
+msgstr "Einzelne Fahrer über alle Jahre suchen und vergleichen."
+
+msgid "Explore year-by-year trends and distributions."
+msgstr "Jahresweise Trends und Verteilungen erkunden."
+
+# yearly analysis
+msgid "Home"
+msgstr "Start"
+
+msgid "Rider Analysis"
+msgstr "Fahreranalyse"
+
+msgid "Yearly Analysis"
+msgstr "Jahresanalyse"
+
+msgid "Country distribution by year"
+msgstr "Länderverteilung nach Jahr"
+
+msgid "Share (%)"
+msgstr "Anteil (%)"
+
+msgid "Other"
+msgstr "Andere"
+
+msgid "Country"
+msgstr "Land"
+
+# chart y-axis titles
+msgid "Time behind leader"
+msgstr "Abstand zum Führenden"
+
+msgid "Rank (1 = best)"
+msgstr "Rang (1 = Bester)"
+
+msgid "Overall rank across all categories (1 = best)"
+msgstr "Gesamtrang über alle Kategorien (1 = Bester)"
+
+msgid "Starting position % of field (lower = better)"
+msgstr "Startposition % des Feldes (niedriger = besser)"
+
+msgid "Starting number (lower = better seeding)"
+msgstr "Startnummer (niedriger = bessere Setzung)"
